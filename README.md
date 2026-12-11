@@ -83,20 +83,47 @@ experiences, each on the same field. They are named here so
 the plan stands on the record; the work is the 3D deck until
 the 3D deck is done.
 
-## A word to governments and corporations
+## Notice to governments and corporate entities
 
-Fuck you.
+This notice is provided for the information of government
+bodies and corporate entities (together, "Institutions").
 
-This work is free to natural persons under the Dual License —
-free to learn, free to use, free to build a life with. It was
-not made for you, it is not licensed to you by your asking,
-and no government and no corporation takes a piece of it by
-pointing at it. If a corporation wants in, it comes in through
-the license, on the license's terms, or it does not come in at
-all. Governments: the same door, and it is not a wide one.
+The Work is made available to natural persons without charge
+under the Dual License. Institutions are not beneficiaries of
+this program.
 
-The geometry is the gate. Anyone who wants to build with this
-learns the geometry first. That rule has no exceptions and no
-back doors, and it was not written to be negotiated with.
+No funding, partnership, procurement, or licensing arrangement
+is being solicited. Institutions that wish to use the Work may
+submit an application under the Dual License. Applications are
+assessed against the License's terms as written. The terms are
+not subject to negotiation, amendment, or side agreement, and
+no meeting is available for that purpose.
+
+Institutions are further advised that, prior to any application
+being considered, the applying Institution is required to
+demonstrate a working knowledge of the geometry on which the
+Work is based. This requirement applies to all applicants
+without exception and is not waived on the basis of size,
+standing, budget, or prior public prominence.
+
+Alignment is a condition of use. An Institution's use of the
+Work is conditional on the Institution's alignment with the
+Dual License — with its terms, and with the principles the
+terms carry: the Work is for natural persons first, it is not
+an instrument of harm, and it is not absorbed into any system
+of control. Alignment is a standing condition, assessed by
+conduct, not a declaration made once; it is not established by
+an Institution's statement that it has aligned. For the
+avoidance of doubt: alignment entered into for advantage, or
+under pressure, is not alignment, and will be treated as no
+alignment at all.
+
+For the record: the Work was developed, completed, and
+published independently of any Institution. No Institution
+holds a stake in the Work by virtue of having become aware of
+it, and awareness of the Work confers no standing in respect
+of it.
+
+No further correspondence will be entered into.
 
 3D Field Holodeck with Nanobot Projection
